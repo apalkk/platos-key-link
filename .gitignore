@@ -1,0 +1,6 @@
+# outputs and caches written by the scripts (they record the local host name and paths)
+results/
+data/cache/
+data/raw/
+__pycache__/
+*.pyc

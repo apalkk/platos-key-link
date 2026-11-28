@@ -1,0 +1,43 @@
+# The tested models and the settings of the reported runs. Read by every script (--config configs/link.yaml).
+paths:
+  root: ..                    # the repository root, relative to this file
+  results: results
+  cache: data/cache
+dtype: float32
+models:                       # key -> Hugging Face model id and the revision used; downloaded on first use
+  q15:    {id: Qwen/Qwen2.5-1.5B, revision: 8faed761d45a263340a0528343f099c05c9a4323}
+  q7:     {id: Qwen/Qwen2.5-7B, revision: d149729398750b98c0af14eb82c78cfe92750796}
+  llama8: {id: meta-llama/Llama-3.1-8B, revision: d04e592bb4f6aa9cfee91e2e20afa771667e1d4b}
+# fit_map.py, run_link.py: [sender, receiver]; the maps are fitted for the first direction and reversed for the second
+directions: [[q15, q7], [q7, q15]]
+xfam:                                     # run_link_crossfamily.py
+  directions: [[llama8, q7], [q7, llama8]]
+  eligible_frac: 0.2                      # eligible layers: at 20% of each model's depth or deeper (7 Llama, 6 Qwen)
+  passage_tok: q15                        # tokenizer that picks the WikiText paragraphs (the one fit_map.py uses)
+grid: {layers: [0, 2, 4, 6, 8, 10, 12, 14, 16], eligible_min: 6}   # layer index = Hugging Face hidden_states index
+# The layer pairs (sender layer, receiver layer) selected on the validation facts in the reported runs. No script
+# reads this key; run_link.py --stage test --pair 6,8 --directions q15:q7 tests at one without the validation grid.
+reported_pairs:
+  q15->q7: [6, 8]
+  q7->q15: [8, 6]
+  llama8->q7: [16, 8]
+  q7->llama8: [14, 10]
+decode: {n_new: 6, batch_size: 64}        # greedy, 6 new tokens; correct iff the output starts with the answer
+filler: prefix                            # slot token: the prefix token repeated (or a literal single-token string)
+fit:                                      # WikiText-103 map fitting
+  source: wikitext103
+  raw: data/raw/wikitext103               # the two train parquet files, downloaded on first use
+  n_passages: 2000
+  passage_tokens: 128
+  n_positions: 100000
+  n_holdout: 5000
+  outlier_factor: 5.0
+  token_cap: 50
+  seed: 0                                 # also the seed of the shuffled and random controls
+  cache_layers: [0, 2, 4, 6, 8, 10, 12, 14, 16]   # the grid; a layer pair off the grid needs its layers added here
+  batch_size: 32
+madeup: {seed: 0, n_val: 500, n_test: 1500, dir: data/madeup}
+limits: {val_items: null, test_items: null}   # optional cap on made-up facts per split for a shorter run (null: all)
+stats: {n_boot: 10000, level: 0.975, seed: 0} # paired bootstrap over facts
+gates: {go_margin: 0.15}                  # verdict GO iff margin (link - best control) >= go_margin, interval low end > 0
+smoke: {n_items: 8, layers: [0, 2], n_passages: 40, n_positions: 1500}   # --smoke: a quick run of the whole code path

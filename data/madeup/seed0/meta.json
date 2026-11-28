@@ -1,0 +1,1857 @@
+{
+  "seed": 0,
+  "generator": "keylink.data.madeup",
+  "n_items": 2000,
+  "counts": {
+    "val": {
+      "birth_city": 100,
+      "profession": 100,
+      "instrument": 100,
+      "residence": 100,
+      "car": 100
+    },
+    "test": {
+      "birth_city": 300,
+      "profession": 300,
+      "instrument": 300,
+      "residence": 300,
+      "car": 300
+    }
+  },
+  "items_sha256": "60b47e2bbac2c15615aeddcb6d8ff3ad053a8483012ee82f70ad229fea8b6e3c",
+  "pools_sha256": "ef64ee82f9b750bddcc823b4d5b8b4ca8250ad29c274c5ca090d8caa92bf95ee",
+  "templates": {
+    "birth_city": {
+      "message": "{name} was born in {answer}.",
+      "query": "{name} was born in the city of",
+      "paraphrase": "The city where {name} was born is"
+    },
+    "profession": {
+      "message": "{name} works as a {answer}.",
+      "query": "{name} works as a",
+      "paraphrase": "The job of {name} is that of a"
+    },
+    "instrument": {
+      "message": "{name} plays the {answer}.",
+      "query": "{name} plays the",
+      "paraphrase": "The instrument that {name} plays is the"
+    },
+    "residence": {
+      "message": "{name} lives in {answer}.",
+      "query": "{name} lives in the country of",
+      "paraphrase": "The country where {name} lives is"
+    },
+    "car": {
+      "message": "{name} drives a {answer}.",
+      "query": "{name} drives a",
+      "paraphrase": "The car that {name} drives is a"
+    }
+  },
+  "tokenizers": {
+    "qwen": {
+      "path": "Qwen/Qwen2.5-1.5B",
+      "tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    "llama": {
+      "path": "meta-llama/Llama-3.1-8B",
+      "tokenizer_json_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa"
+    }
+  },
+  "pool_rules": {
+    "min_size": 25,
+    "target_size": 30,
+    "min_first_token_chars": 3,
+    "first_tokens_distinct": [
+      "qwen",
+      "llama"
+    ],
+    "prefix_free": true,
+    "consonant_sound_after_a": [
+      "profession",
+      "car"
+    ]
+  },
+  "pool_checks": {
+    "birth_city": {
+      "size": 30,
+      "qwen": {
+        "first_ids": [
+          12095,
+          7148,
+          26194,
+          19846,
+          24081,
+          21718,
+          22415,
+          52550,
+          21273,
+          14632,
+          10557,
+          10196,
+          32877,
+          46287,
+          67289,
+          45826,
+          80701,
+          57858,
+          52082,
+          76334,
+          72176,
+          69595,
+          53368,
+          34712,
+          59016,
+          50189,
+          26549,
+          37047,
+          63033,
+          56564
+        ],
+        "first_tokens": [
+          " Paris",
+          " London",
+          " Tokyo",
+          " Berlin",
+          " Madrid",
+          " Rome",
+          " Moscow",
+          " Cairo",
+          " Sydney",
+          " Toronto",
+          " Chicago",
+          " Boston",
+          " Dublin",
+          " Vienna",
+          " Prague",
+          " Athens",
+          " Lisbon",
+          " Oslo",
+          " Stockholm",
+          " Helsinki",
+          " Warsaw",
+          " Budapest",
+          " Istanbul",
+          " Mumbai",
+          " Bangkok",
+          " Seoul",
+          " Beijing",
+          " Shanghai",
+          " Jakarta",
+          " Manila"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "single_token_share": 1.0
+      },
+      "llama": {
+        "first_ids": [
+          12366,
+          7295,
+          27286,
+          20437,
+          25048,
+          22463,
+          23223,
+          53650,
+          21972,
+          14974,
+          10780,
+          10406,
+          33977,
+          47387,
+          68389,
+          46926,
+          81801,
+          58958,
+          53182,
+          77434,
+          73276,
+          70695,
+          54468,
+          35812,
+          60116,
+          51289,
+          27647,
+          38147,
+          64133,
+          57664
+        ],
+        "first_tokens": [
+          " Paris",
+          " London",
+          " Tokyo",
+          " Berlin",
+          " Madrid",
+          " Rome",
+          " Moscow",
+          " Cairo",
+          " Sydney",
+          " Toronto",
+          " Chicago",
+          " Boston",
+          " Dublin",
+          " Vienna",
+          " Prague",
+          " Athens",
+          " Lisbon",
+          " Oslo",
+          " Stockholm",
+          " Helsinki",
+          " Warsaw",
+          " Budapest",
+          " Istanbul",
+          " Mumbai",
+          " Bangkok",
+          " Seoul",
+          " Beijing",
+          " Shanghai",
+          " Jakarta",
+          " Manila"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "single_token_share": 1.0
+      }
+    },
+    "profession": {
+      "size": 30,
+      "qwen": {
+        "first_ids": [
+          11079,
+          10668,
+          15417,
+          28098,
+          36400,
+          75828,
+          75094,
+          88586,
+          17708,
+          49251,
+          29706,
+          6916,
+          29481,
+          22825,
+          94207,
+          44139,
+          44998,
+          89294,
+          94165,
+          26110,
+          92537,
+          50956,
+          71659,
+          90355,
+          67169,
+          95994,
+          28767,
+          47788,
+          27468,
+          82223
+        ],
+        "first_tokens": [
+          " teacher",
+          " doctor",
+          " lawyer",
+          " nurse",
+          " farmer",
+          " baker",
+          " butcher",
+          " plumber",
+          " pilot",
+          " dentist",
+          " chef",
+          " writer",
+          " painter",
+          " journalist",
+          " librarian",
+          " mechanic",
+          " surgeon",
+          " pharmacist",
+          " firefighter",
+          " soldier",
+          " sailor",
+          " tailor",
+          " banker",
+          " cashier",
+          " waiter",
+          " barber",
+          " photographer",
+          " programmer",
+          " scientist",
+          " physicist"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "single_token_share": 1.0
+      },
+      "llama": {
+        "first_ids": [
+          11326,
+          10896,
+          15779,
+          29198,
+          37500,
+          76928,
+          76194,
+          89686,
+          18178,
+          50351,
+          30806,
+          7061,
+          30581,
+          23672,
+          95307,
+          45239,
+          46098,
+          90394,
+          95265,
+          27202,
+          93637,
+          52056,
+          72759,
+          91455,
+          68269,
+          97094,
+          29867,
+          48888,
+          28568,
+          83323
+        ],
+        "first_tokens": [
+          " teacher",
+          " doctor",
+          " lawyer",
+          " nurse",
+          " farmer",
+          " baker",
+          " butcher",
+          " plumber",
+          " pilot",
+          " dentist",
+          " chef",
+          " writer",
+          " painter",
+          " journalist",
+          " librarian",
+          " mechanic",
+          " surgeon",
+          " pharmacist",
+          " firefighter",
+          " soldier",
+          " sailor",
+          " tailor",
+          " banker",
+          " cashier",
+          " waiter",
+          " barber",
+          " photographer",
+          " programmer",
+          " scientist",
+          " physicist"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "single_token_share": 1.0
+      }
+    },
+    "instrument": {
+      "size": 30,
+      "qwen": {
+        "first_ids": [
+          26278,
+          16986,
+          62037,
+          46289,
+          95712,
+          91259,
+          63008,
+          19497,
+          4855,
+          64536,
+          86999,
+          17774,
+          8943,
+          14938,
+          2872,
+          21529,
+          11576,
+          4634,
+          8968,
+          2444,
+          17379,
+          13625,
+          21495,
+          10319,
+          51289,
+          48835,
+          20631,
+          3594,
+          40546,
+          1521
+        ],
+        "first_tokens": [
+          " piano",
+          " guitar",
+          " violin",
+          " drums",
+          " flute",
+          " trumpet",
+          " sax",
+          " clar",
+          " har",
+          " trom",
+          " accordion",
+          " harmon",
+          " ban",
+          " tub",
+          " organ",
+          " bass",
+          " mand",
+          " viol",
+          " bag",
+          " sit",
+          " tamb",
+          " keyboard",
+          " triangle",
+          " pic",
+          " synthes",
+          " recorder",
+          " horn",
+          " mar",
+          " tabla",
+          " did"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          4
+        ],
+        "single_token_share": 0.4667
+      },
+      "llama": {
+        "first_ids": [
+          27374,
+          17418,
+          63137,
+          47389,
+          96812,
+          92359,
+          64108,
+          20064,
+          4960,
+          65636,
+          88099,
+          18249,
+          9120,
+          15286,
+          2942,
+          22253,
+          11837,
+          4738,
+          9145,
+          2503,
+          17834,
+          13939,
+          22217,
+          10532,
+          52389,
+          49935,
+          21281,
+          3678,
+          41646,
+          1550
+        ],
+        "first_tokens": [
+          " piano",
+          " guitar",
+          " violin",
+          " drums",
+          " flute",
+          " trumpet",
+          " sax",
+          " clar",
+          " har",
+          " trom",
+          " accordion",
+          " harmon",
+          " ban",
+          " tub",
+          " organ",
+          " bass",
+          " mand",
+          " viol",
+          " bag",
+          " sit",
+          " tamb",
+          " keyboard",
+          " triangle",
+          " pic",
+          " synthes",
+          " recorder",
+          " horn",
+          " mar",
+          " tabla",
+          " did"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          4
+        ],
+        "single_token_share": 0.4667
+      }
+    },
+    "residence": {
+      "size": 30,
+      "qwen": {
+        "first_ids": [
+          9625,
+          9856,
+          15344,
+          17689,
+          6323,
+          5616,
+          6747,
+          15948,
+          6864,
+          8359,
+          14867,
+          36666,
+          28158,
+          47747,
+          33000,
+          31064,
+          8330,
+          23190,
+          31503,
+          36255,
+          34340,
+          27602,
+          24427,
+          17009,
+          10259,
+          11093,
+          6778,
+          16663,
+          22500,
+          29467
+        ],
+        "first_tokens": [
+          " France",
+          " Germany",
+          " Italy",
+          " Spain",
+          " Japan",
+          " China",
+          " India",
+          " Brazil",
+          " Canada",
+          " Russia",
+          " Egypt",
+          " Kenya",
+          " Nigeria",
+          " Peru",
+          " Chile",
+          " Argentina",
+          " Australia",
+          " Sweden",
+          " Norway",
+          " Finland",
+          " Denmark",
+          " Poland",
+          " Greece",
+          " Turkey",
+          " Iran",
+          " Iraq",
+          " Israel",
+          " Pakistan",
+          " Vietnam",
+          " Thailand"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "single_token_share": 1.0
+      },
+      "llama": {
+        "first_ids": [
+          9822,
+          10057,
+          15704,
+          18157,
+          6457,
+          5734,
+          6890,
+          16327,
+          7008,
+          8524,
+          15212,
+          37766,
+          29258,
+          48847,
+          34100,
+          32164,
+          8494,
+          24067,
+          32603,
+          37355,
+          35440,
+          28702,
+          25431,
+          17442,
+          10471,
+          11340,
+          6921,
+          17076,
+          23315,
+          30567
+        ],
+        "first_tokens": [
+          " France",
+          " Germany",
+          " Italy",
+          " Spain",
+          " Japan",
+          " China",
+          " India",
+          " Brazil",
+          " Canada",
+          " Russia",
+          " Egypt",
+          " Kenya",
+          " Nigeria",
+          " Peru",
+          " Chile",
+          " Argentina",
+          " Australia",
+          " Sweden",
+          " Norway",
+          " Finland",
+          " Denmark",
+          " Poland",
+          " Greece",
+          " Turkey",
+          " Iran",
+          " Iraq",
+          " Israel",
+          " Pakistan",
+          " Vietnam",
+          " Thailand"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "single_token_share": 1.0
+      }
+    },
+    "car": {
+      "size": 30,
+      "qwen": {
+        "first_ids": [
+          29200,
+          28887,
+          14010,
+          29764,
+          33228,
+          50839,
+          41881,
+          61942,
+          59906,
+          59840,
+          80270,
+          42377,
+          27199,
+          50021,
+          45753,
+          73537,
+          67252,
+          66331,
+          69299,
+          77495,
+          87869,
+          42881,
+          49902,
+          63935,
+          78553,
+          55746,
+          73420,
+          71364,
+          24379,
+          19643
+        ],
+        "first_tokens": [
+          " Toyota",
+          " Honda",
+          " Ford",
+          " BMW",
+          " Mercedes",
+          " Volkswagen",
+          " Nissan",
+          " Mazda",
+          " Subaru",
+          " Hyundai",
+          " Kia",
+          " Chevrolet",
+          " Tesla",
+          " Porsche",
+          " Ferrari",
+          " Jaguar",
+          " Volvo",
+          " Renault",
+          " Fiat",
+          " Cadillac",
+          " Lexus",
+          " Dodge",
+          " Jeep",
+          " Chrysler",
+          " Mitsubishi",
+          " Suzuki",
+          " Bentley",
+          " McLaren",
+          " Lincoln",
+          " Mini"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "single_token_share": 1.0
+      },
+      "llama": {
+        "first_ids": [
+          30300,
+          29987,
+          14337,
+          30864,
+          34328,
+          51939,
+          42981,
+          63042,
+          61006,
+          60940,
+          81370,
+          43477,
+          28298,
+          51121,
+          46853,
+          74637,
+          68352,
+          67431,
+          70399,
+          78595,
+          88969,
+          43981,
+          51002,
+          65035,
+          79653,
+          56846,
+          74520,
+          72464,
+          25379,
+          20217
+        ],
+        "first_tokens": [
+          " Toyota",
+          " Honda",
+          " Ford",
+          " BMW",
+          " Mercedes",
+          " Volkswagen",
+          " Nissan",
+          " Mazda",
+          " Subaru",
+          " Hyundai",
+          " Kia",
+          " Chevrolet",
+          " Tesla",
+          " Porsche",
+          " Ferrari",
+          " Jaguar",
+          " Volvo",
+          " Renault",
+          " Fiat",
+          " Cadillac",
+          " Lexus",
+          " Dodge",
+          " Jeep",
+          " Chrysler",
+          " Mitsubishi",
+          " Suzuki",
+          " Bentley",
+          " McLaren",
+          " Lincoln",
+          " Mini"
+        ],
+        "n_tokens": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "single_token_share": 1.0
+      }
+    }
+  },
+  "pool_dropped": {
+    "birth_city": [
+      {
+        "answer": "Nairobi",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Lagos",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Havana",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Montreal",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Vancouver",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Seattle",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Denver",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Houston",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Miami",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Atlanta",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Detroit",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Amsterdam",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Brussels",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Copenhagen",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Zurich",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Geneva",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Munich",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Hamburg",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Milan",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Naples",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Venice",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Barcelona",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Marseille",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Edinburgh",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Glasgow",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Manchester",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Liverpool",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Melbourne",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Osaka",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Kyoto",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Hanoi",
+        "reason": "qwen: first token ' H' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Tehran",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Baghdad",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Dubai",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Jerusalem",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Beirut",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Delhi",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Lima",
+        "reason": "pool already has 30 answers of higher priority"
+      }
+    ],
+    "profession": [
+      {
+        "answer": "carpenter",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "biologist",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "historian",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "translator",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "designer",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "dancer",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "singer",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "poet",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "novelist",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "judge",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "priest",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "veterinarian",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "locksmith",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "miner",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "shepherd",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "professor",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "sculptor",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "jeweler",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "gardener",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "fisherman",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "chemist",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "janitor",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "blacksmith",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "welder",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "electrician",
+        "reason": "follows 'a' but starts with a vowel sound"
+      },
+      {
+        "answer": "engineer",
+        "reason": "follows 'a' but starts with a vowel sound"
+      },
+      {
+        "answer": "architect",
+        "reason": "follows 'a' but starts with a vowel sound"
+      },
+      {
+        "answer": "accountant",
+        "reason": "follows 'a' but starts with a vowel sound"
+      },
+      {
+        "answer": "economist",
+        "reason": "follows 'a' but starts with a vowel sound"
+      },
+      {
+        "answer": "astronaut",
+        "reason": "follows 'a' but starts with a vowel sound"
+      }
+    ],
+    "instrument": [
+      {
+        "answer": "cello",
+        "reason": "qwen: first token ' c' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "ukulele",
+        "reason": "qwen: first token ' uk' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "oboe",
+        "reason": "qwen: first token ' o' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "bassoon",
+        "reason": "qwen: first token ' bass' clashes with kept 'bass'"
+      },
+      {
+        "answer": "xylophone",
+        "reason": "qwen: first token ' xy' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "lute",
+        "reason": "qwen: first token ' l' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "harpsichord",
+        "reason": "qwen: first token ' har' clashes with kept 'harp'"
+      },
+      {
+        "answer": "fiddle",
+        "reason": "qwen: first token ' f' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "cymbals",
+        "reason": "qwen: first token ' c' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "bongos",
+        "reason": "qwen: first token ' b' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "zither",
+        "reason": "qwen: first token ' z' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "dulcimer",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "glockenspiel",
+        "reason": "qwen: first token ' g' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "timpani",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "bugle",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "cornet",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "kazoo",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "ocarina",
+        "reason": "qwen: first token ' o' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "balalaika",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "bouzouki",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "theremin",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "euphonium",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "vibraphone",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "castanets",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "maracas",
+        "reason": "qwen: first token ' mar' clashes with kept 'marimba'"
+      },
+      {
+        "answer": "conga",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "gong",
+        "reason": "qwen: first token ' g' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "lyre",
+        "reason": "qwen: first token ' ly' has fewer than 3 characters after the space"
+      }
+    ],
+    "residence": [
+      {
+        "answer": "Indonesia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Malaysia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Ireland",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Portugal",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Austria",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Switzerland",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Belgium",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Hungary",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Romania",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Ukraine",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Morocco",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Algeria",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Ethiopia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Ghana",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Cuba",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Colombia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Venezuela",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Bolivia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Jamaica",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Iceland",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Mongolia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Nepal",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Bangladesh",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Mexico",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Croatia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Serbia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Bulgaria",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Tunisia",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Uganda",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Tanzania",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Senegal",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Ecuador",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Uruguay",
+        "reason": "pool already has 30 answers of higher priority"
+      }
+    ],
+    "car": [
+      {
+        "answer": "Lamborghini",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Peugeot",
+        "reason": "qwen: first token ' Pe' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Buick",
+        "reason": "qwen: first token ' Bu' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Maserati",
+        "reason": "qwen: first token ' M' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Bugatti",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Skoda",
+        "reason": "qwen: first token ' Sk' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Saab",
+        "reason": "qwen: first token ' Sa' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Pontiac",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Lotus",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Lancia",
+        "reason": "qwen: first token ' L' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Dacia",
+        "reason": "qwen: first token ' D' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Datsun",
+        "reason": "qwen: first token ' D' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Rivian",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Polestar",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Hummer",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Plymouth",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Proton",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Tata",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Geely",
+        "reason": "qwen: first token ' Ge' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Lada",
+        "reason": "qwen: first token ' L' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Daewoo",
+        "reason": "qwen: first token ' Da' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Holden",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Packard",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Studebaker",
+        "reason": "qwen: first token ' St' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Koenigsegg",
+        "reason": "qwen: first token ' K' has fewer than 3 characters after the space"
+      },
+      {
+        "answer": "Pagani",
+        "reason": "pool already has 30 answers of higher priority"
+      },
+      {
+        "answer": "Audi",
+        "reason": "follows 'a' but starts with a vowel sound"
+      },
+      {
+        "answer": "Acura",
+        "reason": "follows 'a' but starts with a vowel sound"
+      },
+      {
+        "answer": "Opel",
+        "reason": "follows 'a' but starts with a vowel sound"
+      },
+      {
+        "answer": "Infiniti",
+        "reason": "follows 'a' but starts with a vowel sound"
+      }
+    ]
+  },
+  "message_tokens": {
+    "qwen": {
+      "min": 8,
+      "max": 13,
+      "mean": 9.9535,
+      "hist": {
+        "8": 138,
+        "9": 560,
+        "10": 714,
+        "11": 450,
+        "12": 121,
+        "13": 17
+      }
+    },
+    "llama": {
+      "min": 8,
+      "max": 13,
+      "mean": 9.914,
+      "hist": {
+        "8": 151,
+        "9": 571,
+        "10": 716,
+        "11": 439,
+        "12": 107,
+        "13": 16
+      }
+    }
+  },
+  "query_tokens": {
+    "qwen": {
+      "min": 6,
+      "max": 14,
+      "mean": 8.834,
+      "hist": {
+        "6": 157,
+        "7": 448,
+        "8": 386,
+        "9": 247,
+        "10": 322,
+        "11": 261,
+        "12": 142,
+        "13": 34,
+        "14": 3
+      }
+    },
+    "llama": {
+      "min": 6,
+      "max": 14,
+      "mean": 8.794,
+      "hist": {
+        "6": 169,
+        "7": 451,
+        "8": 380,
+        "9": 251,
+        "10": 323,
+        "11": 258,
+        "12": 137,
+        "13": 28,
+        "14": 3
+      }
+    }
+  },
+  "query_paraphrase_tokens": {
+    "qwen": {
+      "min": 9,
+      "max": 15,
+      "mean": 11.234,
+      "hist": {
+        "9": 74,
+        "10": 445,
+        "11": 707,
+        "12": 528,
+        "13": 207,
+        "14": 37,
+        "15": 2
+      }
+    },
+    "llama": {
+      "min": 9,
+      "max": 15,
+      "mean": 11.194,
+      "hist": {
+        "9": 81,
+        "10": 464,
+        "11": 707,
+        "12": 517,
+        "13": 198,
+        "14": 31,
+        "15": 2
+      }
+    }
+  },
+  "wrong_partners": {
+    "qwen": {
+      "min": 1,
+      "max": 145,
+      "mean": 71.311
+    },
+    "llama": {
+      "min": 1,
+      "max": 147,
+      "mean": 71.757
+    },
+    "wrong_id_equals_wrong_id_llama": 1845
+  },
+  "names": {
+    "n_parts_accepted": 4016,
+    "n_items_renamed_for_partner": 8,
+    "rejections": {
+      "already used": 47,
+      "banned substring": 45,
+      "contains a pool answer": 19,
+      "ends in e": 176,
+      "in the curated blocklist": 65,
+      "in the word list": 212,
+      "length out of range": 912,
+      "repeated consonant": 86,
+      "repeated syllable": 104,
+      "single llama token": 3,
+      "single qwen token": 14
+    },
+    "lexicon": {
+      "path": "/usr/share/dict/words",
+      "sha256": "bd0dfa593a347e0755fbfceb60bea4a2cd88d0caa409e28e71786b5bf1bcf4aa",
+      "n_words": 462980
+    },
+    "blocked_parts": 332
+  }
+}
